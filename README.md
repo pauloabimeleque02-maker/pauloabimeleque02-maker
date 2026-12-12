@@ -59,17 +59,14 @@ My interests include:
 
 🤝 Let's Connect!
 
-<p>
-<a href="https://github.com/YOUR_USERNAME">
+<p align="left">
+<a href="https://github.com/YOUR_USERNAME" target="_blank">
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
 </a>
-<a href=https://www.linkedin.com/in/paulo-abimeleque-albuquerque-andrade-6584931a9?utm_source=share_via&utm_content=profile&utm_medium=member_android">
+<a href="https://www.linkedin.com/in/paulo-abimeleque-albuquerque-andrade-6584931a9" target="_blank">
 <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
-</p>---
-
-<p align="center">
-<img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&style=flat-square&color=36BCF7&label=PROFILE+VIEWS" />
-</p><p align="center">
-<strong>"Great things are built one line of code at a time."</strong>
-</p><p align="center">⭐ Thanks for visiting my profile!</p>
+<a href="https://www.instagram.com/leywin_design" target="_blank">
+<img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
+</a>
+</p>
