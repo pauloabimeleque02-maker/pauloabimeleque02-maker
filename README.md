@@ -34,9 +34,9 @@ Programming Languages
 
 <p align="center">
 <img height="165" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=pauloabimeleque02-maker&layout=compact&theme=tokyonight&hide_border=true" />
 </p><p align="center">
-<img width="70%" src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight&hide_border=true" />
+<img width="70%" src="https://streak-stats.demolab.com?user=pauloabimeleque02-maker&theme=tokyonight&hide_border=true" />
 </p>🎯 Currently Focused On
 
 - Developing backend applications with Java and Spring Boot.
@@ -60,7 +60,7 @@ My interests include:
 🤝 Let's Connect!
 
 <p align="left">
-<a href="https://github.com/YOUR_USERNAME" target="_blank">
+<a href="https://github.com/pauloabimeleque02-maker" target="_blank">
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 <a href="https://www.linkedin.com/in/paulo-abimeleque-albuquerque-andrade-6584931a9" target="_blank">
