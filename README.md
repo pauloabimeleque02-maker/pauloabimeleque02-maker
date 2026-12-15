@@ -33,7 +33,7 @@ Programming Languages
 </p>📊 GitHub Statistics
 
 <p align="center">
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=pauloabimeleque02-makerE&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" />
 <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=pauloabimeleque02-maker&layout=compact&theme=tokyonight&hide_border=true" />
 </p><p align="center">
 <img width="70%" src="https://streak-stats.demolab.com?user=pauloabimeleque02-maker&theme=tokyonight&hide_border=true" />
